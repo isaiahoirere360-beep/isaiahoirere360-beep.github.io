@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FarmFresh | Fresh from our farm to your table</title>
+<meta name="description" content="Fresh eggs, chicken meat, cabbage and sweet potatoes delivered to your door. FarmFresh — natural, affordable, fast. Order in 60 seconds.">
+<meta property="og:title" content="FarmFresh — Fresh from our farm to your table">
+<meta property="og:description" content="Fresh eggs, chicken, and vegetables delivered. Order in 60 seconds.">
+<meta property="og:image" content="https://images.pexels.com/photos/15428991/pexels-photo-15428991.jpeg?auto=compress&w=1200">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="preconnect" href="https://images.pexels.com">
+<link rel="dns-prefetch" href="https://images.pexels.com">
+<style>
+:root{--green:#238447;--green-dark:#176b36;--green-soft:#eaf5ed;--ink:#17221b;--muted:#718078;--line:#e7eee9;--cream:#fbfdfb;--shadow:0 12px 34px rgba(25,65,40,.08);--amber:#e9a23b;--red:#db6868}
+html{scroll-behavior:smooth}
+#home,#shop,#categories,#why,#contact{scroll-margin-top:90px}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1240px;margin:auto;padding:0 28px}
+header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;width:100%;gap:20px}.logo{font-size:21px;font-weight:800;letter-spacing:-.8px;display:flex;align-items:center;gap:9px;cursor:pointer}.logo-mark{width:34px;height:34px;border-radius:11px;background:var(--green-soft);display:grid;place-items:center;color:var(--green);font-size:20px}.navlinks{display:flex;gap:28px;align-items:center}.navlinks a{color:#3e4b43;text-decoration:none;font-size:13px;font-weight:600}.navlinks a:hover,.navlinks a.active{color:var(--green)}.navright{display:flex;align-items:center;gap:12px}.search{border:1px solid var(--line);border-radius:11px;padding:10px 13px;width:210px;outline:none}.search:focus{border-color:var(--green)}.iconbtn{border:1px solid var(--line);background:white;width:40px;height:40px;border-radius:12px;position:relative;font-size:17px}.count{position:absolute;right:-5px;top:-6px;background:var(--green);color:white;border-radius:20px;font-size:10px;padding:2px 6px}
+
+/* HERO CAROUSEL */
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:30px;padding:52px 0 26px;min-height:390px}.eyebrow{display:inline-block;background:var(--green-soft);color:var(--green-dark);font-size:11px;font-weight:800;letter-spacing:.4px;padding:7px 12px;border-radius:7px}.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.06;letter-spacing:-2.6px;margin:17px 0 14px;max-width:510px}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:440px;margin:0 0 24px}.actions{display:flex;gap:11px}.btn{border:0;border-radius:9px;padding:12px 19px;font-weight:700;font-size:13px;transition:.2s}.btn-primary{background:var(--green);color:#fff;box-shadow:0 6px 15px #23844725}.btn-primary:hover{background:var(--green-dark);transform:translateY(-1px)}.btn-light{background:white;border:1px solid var(--line);color:var(--ink)}.hero-art{height:340px;border-radius:24px;background:linear-gradient(135deg,#f3f8f2,#e6f1e6);position:relative;overflow:hidden}.hero-slides{display:flex;height:100%;transition:transform .5s ease}.hero-slide{min-width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:14px;padding:30px}.hero-slide img{width:clamp(80px,9vw,130px);height:clamp(110px,12vw,165px);object-fit:cover;border-radius:20px;background:white;box-shadow:var(--shadow);transition:transform .3s}.hero-slide img:hover{transform:translateY(-6px) scale(1.02)}.hero-slide img:nth-child(2){transform:translateY(-20px)}.hero-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:2}.hero-dots button{width:8px;height:8px;border:0;border-radius:50%;background:#23844755;padding:0}.hero-dots button.active{background:var(--green);width:22px;border-radius:20px;transition:.3s}
+
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#f7faf7;border:1px solid var(--line);padding:18px 20px;border-radius:14px;margin:4px 0 20px}.trust-item{display:flex;gap:10px;align-items:center}.trust-icon{width:34px;height:34px;border-radius:10px;background:white;color:var(--green);display:grid;place-items:center;font-size:17px}.trust strong{display:block;font-size:12px}.trust small{color:var(--muted);font-size:10px}
+
+/* SOCIAL PROOF */
+.social-proof{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 52px;padding:22px;border-radius:14px;background:linear-gradient(135deg,#238447,#176b36);color:white}.sp-item{text-align:center}.sp-item strong{display:block;font-size:24px;letter-spacing:-.8px}.sp-item small{font-size:11px;color:#dff1e4;opacity:.9}
+
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:0 0 18px}.section-head h2{font-size:22px;letter-spacing:-.6px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.text-link{color:var(--green);font-size:12px;font-weight:700;text-decoration:none;cursor:pointer}.text-link:hover{text-decoration:underline}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:54px}.category{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:white;text-align:left;padding:0;transition:.2s}.category:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfe4d3}.cat-art{height:145px;background:linear-gradient(145deg,#f5f8f3,#eaf2e8);overflow:hidden}.cat-art img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.category:hover .cat-art img{transform:scale(1.06)}.cat-copy{padding:13px 14px}.cat-copy strong{display:block;font-size:14px}.cat-copy small{color:var(--muted);font-size:11px}.cat-copy span{display:block;color:var(--green);font-size:11px;font-weight:700;margin-top:10px}
+
+.shop{padding:10px 0 55px}.shop-layout{display:grid;grid-template-columns:220px 1fr;gap:25px}.filters{border:1px solid var(--line);border-radius:14px;padding:18px;height:max-content;position:sticky;top:95px}.filters h3{font-size:14px;margin:0 0 12px}.filter-list{display:grid;gap:5px}.filter-list button{border:0;background:transparent;text-align:left;padding:9px 10px;border-radius:8px;color:#536158;font-size:12px}.filter-list button.selected,.filter-list button:hover{background:var(--green-soft);color:var(--green-dark);font-weight:700}.filter-sep{height:1px;background:var(--line);margin:17px 0}.filters label{display:block;font-size:11px;color:#59675e;margin:10px 0 6px}.filters input[type=range]{width:100%;accent-color:var(--green)}.filters select{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;background:white;font-size:12px}.filter-apply{width:100%;margin-top:14px}
+.products-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.products-top h2{margin:0;font-size:22px}.products-top p{margin:4px 0 0;color:var(--muted);font-size:12px}.products-top select{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:white;font-size:12px}
+.mobile-chips{display:none;gap:8px;overflow-x:auto;padding:0 0 16px;margin-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.mobile-chips::-webkit-scrollbar{display:none}.mobile-chips button{border:1px solid var(--line);background:white;padding:8px 14px;border-radius:20px;font-size:12px;white-space:nowrap;color:#536158;font-weight:600}.mobile-chips button.selected{background:var(--green);color:white;border-color:var(--green)}
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;background:#fff;position:relative;cursor:pointer}.product:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#cfe4d3}.product-art{height:180px;background:linear-gradient(145deg,#f7f8f4,#eaf1e8);position:relative;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.product:hover .product-art img{transform:scale(1.06)}.tag{position:absolute;left:12px;top:12px;background:white;color:var(--green);font-size:10px;font-weight:800;padding:5px 8px;border-radius:6px;z-index:1}.tag.hot{background:linear-gradient(135deg,#ff7a3d,#e94f37);color:white}.badge-low{position:absolute;left:12px;bottom:12px;background:#db6868ee;color:white;font-size:10px;font-weight:800;padding:5px 8px;border-radius:6px;backdrop-filter:blur(6px);z-index:1}.heart{position:absolute;right:10px;top:10px;border:0;background:#ffffffd9;border-radius:50%;width:30px;height:30px;font-size:15px;z-index:2}.product-info{padding:13px}.rating{font-size:10px;color:#e9a23b;margin-bottom:5px}.rating small{color:var(--muted);margin-left:3px}.product-info h3{font-size:13px;margin:0 0 3px}.product-info p{font-size:10px;color:var(--muted);margin:0 0 11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.price-row{display:flex;justify-content:space-between;align-items:center;gap:6px}.price{font-weight:800;font-size:14px}.price s{color:var(--muted);font-weight:500;font-size:11px;margin-right:3px}.unit{font-size:10px;color:var(--muted);font-weight:500}.add{border:1px solid #cfe4d3;color:var(--green);background:#fff;border-radius:8px;padding:7px 10px;font-size:11px;font-weight:700;white-space:nowrap}.add:hover{background:var(--green);color:#fff}
+
+/* TESTIMONIALS */
+.testimonials{margin:0 0 60px}.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.testi{border:1px solid var(--line);border-radius:14px;padding:20px;background:white;transition:.2s}.testi:hover{box-shadow:var(--shadow);transform:translateY(-2px)}.testi .stars{color:#e9a23b;font-size:12px;margin-bottom:8px}.testi p{font-size:12px;color:#3e4b43;margin:0 0 14px;line-height:1.6}.testi .who{display:flex;align-items:center;gap:10px}.testi .avatar{width:34px;height:34px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:13px}.testi strong{display:block;font-size:12px}.testi small{color:var(--muted);font-size:10px}
+
+.why{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 60px}.why-box,.newsletter{border-radius:16px;background:#f7faf7;border:1px solid var(--line);padding:24px}.why-box h2,.newsletter h2{font-size:19px;margin:0 0 16px}.why-points{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.why-point{background:white;border-radius:10px;padding:14px}.why-point b{display:block;font-size:12px}.why-point small{color:var(--muted);font-size:10px}.why-point i{font-style:normal;color:var(--green);font-size:20px}.newsletter{background:linear-gradient(135deg,#238447,#176b36);color:white}.newsletter p{font-size:12px;color:#e1f1e4}.newsletter-form{display:flex;gap:8px;margin-top:16px}.newsletter input{min-width:0;flex:1;border:0;border-radius:8px;padding:11px;font-size:12px}.newsletter button{background:#fff;color:var(--green-dark);border:0;border-radius:8px;padding:0 14px;font-size:11px;font-weight:800}
+
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float{position:fixed;bottom:22px;right:22px;background:#25D366;color:white;padding:12px 18px;border-radius:50px;text-decoration:none;font-weight:700;font-size:14px;box-shadow:0 8px 24px rgba(37,211,102,.4);z-index:16;display:flex;align-items:center;gap:8px;transition:.2s}.whatsapp-float:hover{transform:scale(1.05);box-shadow:0 10px 30px rgba(37,211,102,.55)}
+
+/* MOBILE CART BAR */
+.mobile-cart-bar{display:none;position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);padding:12px 16px;z-index:15;box-shadow:0 -4px 20px rgba(0,0,0,.08);align-items:center;justify-content:space-between;gap:12px}.mobile-cart-bar strong{display:block;font-size:13px}.mobile-cart-bar small{color:var(--muted);font-size:11px}
+
+/* CART */
+.overlay{position:fixed;inset:0;background:#0d1a1280;z-index:20;display:none;justify-content:flex-end}.overlay.open{display:flex}.cart-panel{width:min(430px,100%);height:100%;background:white;padding:25px;display:flex;flex-direction:column;box-shadow:-10px 0 40px #0002;animation:slide .22s ease}@keyframes slide{from{transform:translateX(30px);opacity:.7}to{transform:none;opacity:1}}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.cart-head h2{font-size:20px;margin:0}.close{border:0;background:transparent;font-size:24px}.cart-items{overflow:auto;flex:1;padding:10px 0}.cart-item{display:grid;grid-template-columns:62px 1fr auto;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}.cart-thumb{height:62px;border-radius:10px;background:#f0f5ed;overflow:hidden}.cart-thumb img{width:100%;height:100%;object-fit:cover}.cart-item strong{font-size:12px}.cart-item small{display:block;color:var(--muted);font-size:10px}.qty{display:flex;align-items:center;gap:9px;margin-top:7px}.qty button{width:23px;height:23px;border:1px solid var(--line);border-radius:6px;background:white}.qty span{font-size:11px}.remove{border:0;background:none;color:#a4ada7}.cart-summary{border-top:1px solid var(--line);padding-top:15px}.sumline{display:flex;justify-content:space-between;font-size:12px;margin:8px 0;color:#536158}.sumline.total{font-size:16px;font-weight:800;color:var(--ink);padding-top:8px}.sumline .free{color:var(--green);font-weight:700}.checkout{width:100%;margin-top:12px}.secure{text-align:center;color:var(--muted);font-size:10px;margin-top:10px}.empty{text-align:center;color:var(--muted);padding:55px 10px}.empty div{font-size:45px;margin-bottom:10px}
+.free-delivery{background:#f0f7f1;border:1px dashed #cfe4d3;border-radius:10px;padding:12px;margin:6px 0 12px;font-size:11px}.free-delivery-bar{height:6px;background:#e0ebe1;border-radius:20px;overflow:hidden;margin-bottom:6px}.free-delivery-bar div{height:100%;background:var(--green);border-radius:20px;transition:width .4s}.free-delivery.success{background:var(--green-soft);border-color:var(--green);color:var(--green-dark);font-weight:700;text-align:center}
+
+/* MODALS */
+.modal{position:fixed;inset:0;background:#0d1a1280;z-index:30;display:none;place-items:center;padding:18px;overflow-y:auto}.modal.open{display:grid}.modal-card{width:min(520px,100%);background:white;border-radius:18px;padding:25px;box-shadow:var(--shadow);position:relative;max-height:92vh;overflow-y:auto}.modal-card h2{margin:0 0 5px}.modal-card p{margin:0 0 18px;color:var(--muted);font-size:12px}.modal-card .close{position:absolute;right:12px;top:8px;z-index:2}
+
+/* PRODUCT DETAIL */
+.pd-img{width:100%;height:250px;object-fit:cover;border-radius:12px;margin-bottom:14px}.pd-grid{display:block}.pd-info h2{margin:6px 0 4px;font-size:22px;letter-spacing:-.5px}.pd-price{font-size:22px;font-weight:800;color:var(--green);margin-bottom:12px}.pd-price small{color:var(--muted);font-weight:500;font-size:12px}.pd-desc{font-size:13px;color:#536158;margin:0 0 16px}.pd-meta{display:flex;flex-direction:column;gap:6px;font-size:11px;color:var(--green-dark);margin:0 0 18px;background:var(--green-soft);padding:12px;border-radius:9px}.pd-qty{display:flex;align-items:center;gap:10px;margin:0 0 14px}.pd-qty label{font-size:12px;font-weight:700}.pd-qty button{width:32px;height:32px;border:1px solid var(--line);border-radius:8px;background:white}.pd-qty span{font-size:14px;font-weight:700;min-width:24px;text-align:center}.pd-add{width:100%}.pd-reviews{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}.pd-reviews h3{font-size:14px;margin:0 0 12px}.pd-review{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.pd-review:last-child{border:0}.pd-review .who{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}.pd-review b{font-size:12px}.pd-review small{color:var(--muted);font-size:10px}.pd-review .stars{color:#e9a23b;font-size:11px}.pd-review p{margin:0;font-size:12px;color:#536158}
+
+/* CHECKOUT STEPS */
+.steps{display:flex;gap:6px;margin-bottom:18px}.step{flex:1;height:4px;background:var(--line);border-radius:20px}.step.active{background:var(--green)}.field{margin:12px 0}.field label{display:block;font-size:11px;font-weight:700;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;outline:none}.field textarea{min-height:75px;resize:vertical}.modal-actions{display:flex;gap:9px;margin-top:18px}.modal-actions button{flex:1}
+.review-box{background:#f7faf7;border-radius:10px;padding:14px;margin:12px 0;font-size:12px}.review-box .line{display:flex;justify-content:space-between;padding:4px 0;color:#536158}.review-box .line.total{font-weight:800;color:var(--ink);font-size:14px;border-top:1px solid var(--line);padding-top:8px;margin-top:6px}
+
+/* ORDER AGAIN */
+.order-again{background:linear-gradient(135deg,#fff8e6,#fff0cc);border:1px solid #f0d98a;border-radius:12px;padding:14px 18px;margin:0 0 20px;display:none;align-items:center;gap:12px;justify-content:space-between}.order-again.show{display:flex}.order-again div{font-size:12px}.order-again b{font-size:13px;display:block;color:#865c0c}.order-again small{color:#a0793a}.order-again button{background:var(--green);color:white;border:0;border-radius:8px;padding:9px 14px;font-size:11px;font-weight:700;white-space:nowrap}
+
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#17221b;color:white;padding:11px 17px;border-radius:10px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:35px}.hero-art{height:240px}.trust{grid-template-columns:repeat(2,1fr)}.social-proof{grid-template-columns:repeat(2,1fr);gap:14px}.shop-layout{grid-template-columns:1fr}.filters{display:none}.mobile-chips{display:flex}.product-grid{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}.testi-grid{grid-template-columns:1fr}.why{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:0 16px}header{height:68px}.search{width:135px}.logo{font-size:18px}.hero h1{font-size:32px;letter-spacing:-1.4px}.hero p{font-size:14px}.hero-art{height:170px}.hero-slide{gap:8px;padding:16px}.hero-slide img{width:70px;height:90px}.hero-slide img:nth-child(2){transform:translateY(-12px)}.trust{padding:14px;gap:10px}.trust-item{align-items:flex-start}.categories{gap:10px}.cat-art{height:110px}.cat-copy{padding:10px}.product-grid{gap:10px}.product-art{height:140px}.product-info{padding:10px}.add{padding:6px 8px;font-size:10px}.why-points{gap:8px}.footer-inner{flex-direction:column;padding-bottom:60px}.products-top{align-items:flex-start;gap:10px;flex-direction:column}.mobile-cart-bar{display:flex}.whatsapp-float{bottom:80px;padding:10px 14px;font-size:13px}.whatsapp-float span{display:none}.social-proof strong{font-size:20px}.pd-img{height:200px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo" id="logoBtn"><span class="logo-mark">🌿</span>FarmFresh</div>
+  <nav class="navlinks" id="navLinks">
+    <a class="active" href="#home" data-target="home">Home</a>
+    <a href="#shop" data-target="shop">Shop</a>
+    <a href="#categories" data-target="categories">Categories</a>
+    <a href="#why" data-target="why">About Us</a>
+    <a href="#contact" data-target="contact">Contact</a>
+  </nav>
+  <div class="navright">
+    <input id="search" class="search" placeholder="Search products..." aria-label="Search products">
+    <a class="text-link" href="farmfresh_admin.html" style="white-space:nowrap">Admin</a>
+    <button class="iconbtn" id="cartOpen" aria-label="Open cart">🛒<span class="count" id="cartCount">0</span></button>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section class="hero" id="home">
+  <div>
+    <span class="eyebrow">FRESH FROM OUR FARM</span>
+    <h1>Fresh. Natural.<br><span>Delivered</span> to You.</h1>
+    <p>Quality farm products you can trust. Fresh eggs, chicken meat, and farm produce delivered right to your door — often within 24 hours.</p>
+    <div class="actions">
+      <button class="btn btn-primary" data-target="shop">Shop Now</button>
+      <button class="btn btn-light" data-target="why">Learn More</button>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-slides" id="heroSlides"></div>
+    <div class="hero-dots" id="heroDots"></div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="trust-item"><span class="trust-icon">♧</span><div><strong>Fresh &amp; Natural</strong><small>Farm-fresh products</small></div></div>
+  <div class="trust-item"><span class="trust-icon">✓</span><div><strong>Quality Guaranteed</strong><small>Carefully selected</small></div></div>
+  <div class="trust-item"><span class="trust-icon">↗</span><div><strong>Fast Delivery</strong><small>To your doorstep</small></div></div>
+  <div class="trust-item"><span class="trust-icon">▣</span><div><strong>Secure Ordering</strong><small>Simple checkout</small></div></div>
+</section>
+
+<section class="social-proof">
+  <div class="sp-item"><strong>500+</strong><small>Happy customers</small></div>
+  <div class="sp-item"><strong>4.8★</strong><small>Average rating</small></div>
+  <div class="sp-item"><strong>24 hrs</strong><small>Delivery time</small></div>
+  <div class="sp-item"><strong>100%</strong><small>Fresh guarantee</small></div>
+</section>
+
+<div class="order-again" id="orderAgain">
+  <div><b>👋 Welcome back!</b><small id="orderAgainText">Want to repeat your last order?</small></div>
+  <button onclick="repeatOrder()">Order again</button>
+</div>
+
+<section id="categories">
+  <div class="section-head"><div><h2>Shop by Category</h2><p>Choose from our fresh farm selection</p></div><a class="text-link" data-target="shop">View all products →</a></div>
+  <div class="categories">
+    <button class="category" onclick="chooseCategory('Eggs')"><div class="cat-art"><img src="https://images.pexels.com/photos/15428991/pexels-photo-15428991.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Farm fresh eggs" loading="lazy"></div><div class="cat-copy"><strong>Eggs</strong><small>Farm fresh eggs</small><span>Shop Now →</span></div></button>
+    <button class="category" onclick="chooseCategory('Chicken Meat')"><div class="cat-art"><img src="https://images.pexels.com/photos/6107734/pexels-photo-6107734.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fresh chicken meat" loading="lazy"></div><div class="cat-copy"><strong>Chicken Meat</strong><small>Fresh chicken meat</small><span>Shop Now →</span></div></button>
+    <button class="category" onclick="chooseCategory('Vegetables')"><div class="cat-art"><img src="https://images.pexels.com/photos/10691570/pexels-photo-10691570.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fresh cabbage" loading="lazy"></div><div class="cat-copy"><strong>Vegetables</strong><small>Fresh green produce</small><span>Shop Now →</span></div></button>
+    <button class="category" onclick="chooseCategory('Sweet Potatoes')"><div class="cat-art"><img src="https://images.pexels.com/photos/13059602/pexels-photo-13059602.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sweet potatoes" loading="lazy"></div><div class="cat-copy"><strong>Sweet Potatoes</strong><small>Fresh sweet potatoes</small><span>Shop Now →</span></div></button>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="section-head"><div><h2>Our Fresh Products</h2><p>Good food, grown and sourced with care.</p></div></div>
+  <div class="shop-layout">
+    <aside class="filters">
+      <h3>Categories</h3>
+      <div class="filter-list" id="filterList">
+        <button class="selected" data-cat="All">All Products</button>
+        <button data-cat="Eggs">Eggs</button>
+        <button data-cat="Chicken Meat">Chicken Meat</button>
+        <button data-cat="Vegetables">Vegetables</button>
+        <button data-cat="Sweet Potatoes">Sweet Potatoes</button>
+      </div>
+      <div class="filter-sep"></div>
+      <h3>Filters</h3>
+      <label for="maxPrice">Maximum price: <b id="priceLabel">KSh 1,000</b></label>
+      <input type="range" id="maxPrice" min="50" max="1000" step="50" value="1000">
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+      <button class="btn btn-primary filter-apply" id="resetFilters">Reset filters</button>
+    </aside>
+    <div>
+      <div class="mobile-chips" id="mobileChips"></div>
+      <div class="products-top">
+        <div><h2 id="productHeading">All Products</h2><p id="productCount">Showing all products</p></div>
+        <select id="sortMobile" aria-label="Sort products">
+          <option value="featured">Sort by: Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="section-head"><div><h2>What Our Customers Say</h2><p>Real feedback from real FarmFresh customers</p></div></div>
+  <div class="testi-grid">
+    <div class="testi"><div class="stars">★★★★★</div><p>"The eggs are incredibly fresh — you can tell the difference from supermarket ones. Delivery was fast and the packaging was clean."</p><div class="who"><div class="avatar">JW</div><div><strong>Jane W.</strong><small>Nairobi · 3 orders</small></div></div></div>
+    <div class="testi"><div class="stars">★★★★★</div><p>"Ordered chicken and cabbage on WhatsApp, delivered within 4 hours. The chicken was well-cleaned and ready to cook. Will order again."</p><div class="who"><div class="avatar">PK</div><div><strong>Peter K.</strong><small>Kiambu · 7 orders</small></div></div></div>
+    <div class="testi"><div class="stars">★★★★☆</div><p>"Great sweet potatoes and very fair prices. Only issue was that I wanted a bigger bag than what was listed, but customer service sorted it quickly."</p><div class="who"><div class="avatar">AM</div><div><strong>Alice M.</strong><small>Nakuru · 2 orders</small></div></div></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="why-box">
+    <h2>Why Choose FarmFresh?</h2>
+    <div class="why-points">
+      <div class="why-point"><i>♧</i><b>Farm Fresh</b><small>Freshness from farm to table.</small></div>
+      <div class="why-point"><i>♢</i><b>Carefully Selected</b><small>We focus on good quality.</small></div>
+      <div class="why-point"><i>♡</i><b>Support Local</b><small>Supporting local farmers.</small></div>
+      <div class="why-point"><i>♻</i><b>Sustainable</b><small>Thoughtful farming practices.</small></div>
+    </div>
+  </div>
+  <div class="newsletter">
+    <h2>Get farm updates</h2>
+    <p>Sign up for product updates, seasonal offers and fresh news from our farm.</p>
+    <form class="newsletter-form" id="newsletter"><input type="email" placeholder="Enter your email address" required><button>Subscribe</button></form>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap footer-inner">
+    <span class="logo"><span class="logo-mark">🌿</span>FarmFresh</span>
+    <span>Fresh from our farm to your table.</span>
+    <span>© <span id="year"></span> FarmFresh. All rights reserved.</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/254784087194?text=Hi%20FarmFresh%2C%20I%20have%20a%20question" class="whatsapp-float" target="_blank" rel="noopener">💬<span> Chat with us</span></a>
+
+<div class="mobile-cart-bar" id="mobileCartBar">
+  <div><strong id="mcCount">0 items</strong><small id="mcTotal">KSh 0</small></div>
+  <button class="btn btn-primary" onclick="document.getElementById('cartOpen').click()">View Cart →</button>
+</div>
+
+<div class="overlay" id="cartOverlay">
+  <aside class="cart-panel">
+    <div class="cart-head"><h2>Your Cart <span id="cartTitleCount" style="color:var(--muted);font-size:13px"></span></h2><button class="close" id="cartClose">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary" id="cartSummary"></div>
+  </aside>
+</div>
+
+<div class="modal" id="productModal"><div class="modal-card" id="productDetail"></div></div>
+
+<div class="modal" id="checkoutModal">
+  <div class="modal-card">
+    <button class="close" onclick="document.getElementById('checkoutModal').classList.remove('open')">×</button>
+    <div class="steps"><div class="step active" data-step="1"></div><div class="step" data-step="2"></div><div class="step" data-step="3"></div></div>
+    <form id="checkoutForm">
+      <div id="step1">
+        <h2>Your details</h2>
+        <p>Step 1 of 3 · Delivery information</p>
+        <div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
+        <div class="field"><label>Phone number</label><input name="phone" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}"></div>
+        <div class="field"><label>Delivery location</label><input name="location" required placeholder="Estate, town or delivery address"></div>
+        <div class="field"><label>Order notes (optional)</label><textarea name="notes" placeholder="Any special instructions?"></textarea></div>
+        <div class="modal-actions"><button type="button" class="btn btn-light" onclick="document.getElementById('checkoutModal').classList.remove('open')">Cancel</button><button type="button" class="btn btn-primary" onclick="gotoStep(2)">Review order →</button></div>
+      </div>
+      <div id="step2" style="display:none">
+        <h2>Review your order</h2>
+        <p>Step 2 of 3 · Confirm items and total</p>
+        <div id="reviewBox" class="review-box"></div>
+        <div class="modal-actions"><button type="button" class="btn btn-light" onclick="gotoStep(1)">← Back</button><button type="button" class="btn btn-primary" onclick="gotoStep(3)">Confirm →</button></div>
+      </div>
+      <div id="step3" style="display:none">
+        <h2>All set! 🎉</h2>
+        <p>Step 3 of 3 · Send your order via WhatsApp</p>
+        <div class="review-box">
+          <div style="font-size:12px;color:#536158;margin-bottom:8px">When you tap <b>Send order via WhatsApp</b>, your order will open in WhatsApp and be sent to FarmFresh. We'll confirm and dispatch within minutes.</div>
+        </div>
+        <div class="modal-actions"><button type="button" class="btn btn-light" onclick="gotoStep(2)">← Back</button><button type="submit" class="btn btn-primary">Send order via WhatsApp</button></div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ============================================================
+// STORE CONFIG
+// ============================================================
+const STORE = {
+  name: 'FarmFresh',
+  whatsapp: '254784087194',
+  deliveryFee: 100,
+  freeDeliveryThreshold: 500,
+  currency: 'KSh'
+};
+
+// ============================================================
+// PRODUCTS
+// ============================================================
+const defaultProducts = [
+  {id:1, name:'Farm Fresh Eggs', cat:'Eggs', price:450, unit:'tray', emoji:'🥚',
+   image:'https://images.pexels.com/photos/15428991/pexels-photo-15428991.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Fresh farm eggs, carefully collected from free-range hens. High in protein, rich golden yolks.',
+   tag:'Popular', stock:35, rating:4.9, reviews:127, badges:['Best seller'], oldPrice:500,
+   reviewsList:[
+     {name:'Jane W.', stars:5, text:'Very fresh, arrived same day. Yolks are so rich!', date:'2025-11-20'},
+     {name:'Peter K.', stars:5, text:'Consistent quality every time. Highly recommended.', date:'2025-11-14'},
+     {name:'Sarah M.', stars:4, text:'Good value. Delivery could be a bit faster.', date:'2025-11-08'}
+   ]},
+  {id:2, name:'Chicken Meat (1kg)', cat:'Chicken Meat', price:650, unit:'kg', emoji:'🍗',
+   image:'https://images.pexels.com/photos/6107734/pexels-photo-6107734.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Fresh chicken meat, cleaned and ready to prepare. Sourced from local farms.',
+   tag:'Fresh', stock:18, rating:4.7, reviews:89, badges:['Fresh'],
+   reviewsList:[
+     {name:'Alice M.', stars:5, text:'Clean and well-prepared. Made a great stew!', date:'2025-11-22'},
+     {name:'John N.', stars:4, text:'Good quality chicken, arrived cold and fresh.', date:'2025-11-10'}
+   ]},
+  {id:3, name:'Fresh Cabbage', cat:'Vegetables', price:80, unit:'head', emoji:'🥬',
+   image:'https://images.pexels.com/photos/10691570/pexels-photo-10691570.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Crisp, fresh green cabbage. Perfect for salads, stir-fries, and traditional dishes.',
+   tag:'Farm fresh', stock:42, rating:4.6, reviews:41, badges:[],
+   reviewsList:[
+     {name:'Mary A.', stars:5, text:'Huge, fresh, crisp head. Very good value.', date:'2025-11-18'}
+   ]},
+  {id:4, name:'Sweet Potatoes (1kg)', cat:'Sweet Potatoes', price:70, unit:'kg', emoji:'🍠',
+   image:'https://images.pexels.com/photos/13059602/pexels-photo-13059602.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Naturally tasty sweet potatoes. Great for roasting, mashing, or making traditional dishes.',
+   tag:'', stock:50, rating:4.8, reviews:64, badges:[],
+   reviewsList:[
+     {name:'Grace K.', stars:5, text:'Sweet and soft. Perfect for breakfast!', date:'2025-11-19'}
+   ]},
+  {id:5, name:'Half Tray Eggs', cat:'Eggs', price:230, unit:'half tray', emoji:'🥚',
+   image:'https://images.pexels.com/photos/15428991/pexels-photo-15428991.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'A convenient half tray of eggs. Perfect for smaller households.',
+   tag:'', stock:20, rating:4.7, reviews:32, badges:[], reviewsList:[]},
+  {id:6, name:'Chicken Drumsticks (1kg)', cat:'Chicken Meat', price:720, unit:'kg', emoji:'🍗',
+   image:'https://images.pexels.com/photos/6107734/pexels-photo-6107734.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Tender chicken drumsticks, perfect for grilling, frying, or baking.',
+   tag:'', stock:4, rating:4.9, reviews:56, badges:['Best seller'],
+   reviewsList:[
+     {name:'David O.', stars:5, text:'Juicy and meaty. My family loved them!', date:'2025-11-21'}
+   ]},
+  {id:7, name:'Spinach Bundle', cat:'Vegetables', price:50, unit:'bundle', emoji:'🥬',
+   image:'https://images.pexels.com/photos/10691570/pexels-photo-10691570.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'Fresh leafy greens for your meals. Iron-rich and versatile.',
+   tag:'', stock:8, rating:4.5, reviews:23, badges:[], reviewsList:[]},
+  {id:8, name:'Sweet Potatoes (5kg)', cat:'Sweet Potatoes', price:320, unit:'5kg bag', emoji:'🍠',
+   image:'https://images.pexels.com/photos/13059602/pexels-photo-13059602.jpeg?auto=compress&cs=tinysrgb&w=700',
+   desc:'A family-size bag of sweet potatoes. Best value for regular buyers.',
+   tag:'Good value', stock:16, rating:4.8, reviews:38, badges:['Family size'],
+   reviewsList:[
+     {name:'Esther N.', stars:5, text:'Great value for a 5kg bag. Will order again.', date:'2025-11-17'}
+   ]}
+];
+
+// ============================================================
+// STATE
+// ============================================================
+let products = JSON.parse(localStorage.getItem('farmfresh-products') || 'null') || defaultProducts;
+if (!localStorage.getItem('farmfresh-products')) localStorage.setItem('farmfresh-products', JSON.stringify(products));
+let cart = JSON.parse(localStorage.getItem('farmfresh-cart') || '{}');
+let activeCat = 'All';
+let maxPrice = Math.max(1000, ...products.map(p => p.price));
+let sortMode = 'featured';
+let pdCurrentQty = 1;
+let pdCurrentId = null;
+
+const money = n => STORE.currency + ' ' + Number(n || 0).toLocaleString('en-KE');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 2400);
+}
+function save() {
+  localStorage.setItem('farmfresh-cart', JSON.stringify(cart));
+  renderCart();
+}
+
+// ============================================================
+// NAVIGATION — explicit scroll handlers
+// ============================================================
+function smoothScrollTo(target) {
+  const id = '#' + target;
+  const el = document.querySelector(id);
+  if (!el) return;
+  const top = el.getBoundingClientRect().top + window.pageYOffset - 80;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  history.replaceState(null, '', id);
+}
+
+// Nav links
+document.querySelectorAll('.navlinks a[data-target]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    smoothScrollTo(a.dataset.target);
+    document.querySelectorAll('.navlinks a').forEach(x => x.classList.remove('active'));
+    a.classList.add('active');
+  });
+});
+
+// Logo
+document.getElementById('logoBtn').addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  history.replaceState(null, '', '#home');
+  document.querySelectorAll('.navlinks a').forEach(x => x.classList.remove('active'));
+  document.querySelector('.navlinks a[data-target="home"]').classList.add('active');
+});
+
+// Any element with data-target (buttons, "View all products", "Shop Now", "Learn More")
+document.querySelectorAll('[data-target]:not(.navlinks a)').forEach(el => {
+  el.addEventListener('click', e => {
+    e.preventDefault();
+    smoothScrollTo(el.dataset.target);
+  });
+});
+
+// ============================================================
+// HERO CAROUSEL
+// ============================================================
+const heroImages = [
+  ['15428991/pexels-photo-15428991', '6107734/pexels-photo-6107734', '10691570/pexels-photo-10691570'],
+  ['13059602/pexels-photo-13059602', '15428991/pexels-photo-15428991', '10691570/pexels-photo-10691570'],
+  ['6107734/pexels-photo-6107734', '13059602/pexels-photo-13059602', '15428991/pexels-photo-15428991']
+];
+let heroIndex = 0;
+function renderHero() {
+  document.getElementById('heroSlides').innerHTML = heroImages.map(set =>
+    `<div class="hero-slide">${set.map(id =>
+      `<img src="https://images.pexels.com/photos/${id}.jpeg?auto=compress&cs=tinysrgb&w=500" loading="lazy" alt="Farm product">`
+    ).join('')}</div>`
+  ).join('');
+  document.getElementById('heroDots').innerHTML = heroImages.map((_, i) =>
+    `<button class="${i === 0 ? 'active' : ''}" onclick="goHero(${i})" aria-label="Slide ${i+1}"></button>`
+  ).join('');
+  setInterval(() => goHero((heroIndex + 1) % heroImages.length), 5000);
+}
+function goHero(i) {
+  heroIndex = i;
+  document.getElementById('heroSlides').style.transform = `translateX(-${i * 100}%)`;
+  document.querySelectorAll('#heroDots button').forEach((b, j) => b.classList.toggle('active', j === i));
+}
+
+// ============================================================
+// FILTERS & PRODUCTS
+// ============================================================
+function chooseCategory(cat) {
+  activeCat = cat;
+  document.querySelectorAll('#filterList button').forEach(b => b.classList.toggle('selected', b.dataset.cat === cat));
+  document.querySelectorAll('#mobileChips button').forEach(b => b.classList.toggle('selected', b.dataset.cat === cat));
+  document.getElementById('productHeading').textContent = cat === 'All' ? 'All Products' : cat;
+  renderProducts();
+  smoothScrollTo('shop');
+}
+function renderMobileChips() {
+  const cats = ['All', 'Eggs', 'Chicken Meat', 'Vegetables', 'Sweet Potatoes'];
+  document.getElementById('mobileChips').innerHTML = cats.map(c =>
+    `<button class="${c === activeCat ? 'selected' : ''}" data-cat="${c}" onclick="chooseCategory('${c}')">${c === 'All' ? 'All Products' : c}</button>`
+  ).join('');
+}
+
+function renderProducts() {
+  let list = products.filter(p => (activeCat === 'All' || p.cat === activeCat) && p.price <= maxPrice);
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  if (q) list = list.filter(p => (p.name + ' ' + p.cat + ' ' + (p.desc || '')).toLowerCase().includes(q));
+  if (sortMode === 'low') list.sort((a, b) => a.price - b.price);
+  if (sortMode === 'high') list.sort((a, b) => b.price - a.price);
+  if (sortMode === 'name') list.sort((a, b) => a.name.localeCompare(b.name));
+  document.getElementById('productCount').textContent = `Showing ${list.length} of ${products.length} products`;
+  document.getElementById('productGrid').innerHTML = list.length ? list.map(p => {
+    const lowStock = (p.stock ?? 99) <= 5;
+    const hot = p.badges && p.badges.includes('Best seller');
+    return `<article class="product" onclick="openProduct(${p.id})">
+      <div class="product-art">
+        <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.insertAdjacentText('afterbegin','${p.emoji}')">
+        ${hot ? '<span class="tag hot">🔥 Best seller</span>' : (p.tag ? `<span class="tag">${esc(p.tag)}</span>` : '')}
+        ${lowStock ? `<span class="badge-low">Only ${p.stock} left!</span>` : ''}
+        <button class="heart" onclick="event.stopPropagation(); toast('Added to your favourites')" aria-label="Favourite">♡</button>
+      </div>
+      <div class="product-info">
+        <div class="rating">★★★★★ <small>${p.rating ?? '4.5'} (${p.reviews ?? 0})</small></div>
+        <h3>${esc(p.name)}</h3>
+        <p>${esc(p.desc)}</p>
+        <div class="price-row">
+          <span class="price">${p.oldPrice ? `<s>${money(p.oldPrice)}</s> ` : ''}${money(p.price)} <span class="unit">/ ${esc(p.unit)}</span></span>
+          <button class="add" onclick="event.stopPropagation(); addToCart(${p.id})">＋ Add</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('') : '<p style="color:var(--muted);grid-column:1/-1;padding:30px;text-align:center">No products match those filters. Try changing your search or price range.</p>';
+}
+
+// ============================================================
+// PRODUCT DETAIL MODAL
+// ============================================================
+function openProduct(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  pdCurrentId = id;
+  pdCurrentQty = 1;
+  document.getElementById('productDetail').innerHTML = `
+    <button class="close" onclick="document.getElementById('productModal').classList.remove('open')">×</button>
+    <img src="${esc(p.image)}" alt="${esc(p.name)}" class="pd-img" onerror="this.style.display='none'">
+    <div class="pd-info">
+      <span class="tag" style="position:static;display:inline-block;margin-bottom:8px">${esc(p.tag || p.cat)}</span>
+      <div class="rating">★★★★★ <small>${p.rating ?? '4.5'} (${p.reviews ?? 0} reviews)</small></div>
+      <h2>${esc(p.name)}</h2>
+      <div class="pd-price">${p.oldPrice ? `<s>${money(p.oldPrice)}</s> ` : ''}${money(p.price)} <small>/ ${esc(p.unit)}</small></div>
+      <p class="pd-desc">${esc(p.desc)}</p>
+      <div class="pd-meta">
+        <span>✓ Fresh from farm</span>
+        <span>✓ Same-day delivery available</span>
+        <span>✓ Quality guaranteed</span>
+        ${(p.stock ?? 99) <= 5 ? `<span style="color:var(--red)">⚠ Only ${p.stock} left in stock</span>` : ''}
+      </div>
+      <div class="pd-qty">
+        <label>Quantity:</label>
+        <button onclick="pdQtyChange(-1)">−</button>
+        <span id="pdQty">1</span>
+        <button onclick="pdQtyChange(1)">＋</button>
+      </div>
+      <button class="btn btn-primary pd-add" onclick="addToCart(${p.id}, pdCurrentQty); document.getElementById('productModal').classList.remove('open'); toast('Added to cart')">
+        Add to cart — ${money(p.price)}
+      </button>
+      ${p.reviewsList && p.reviewsList.length ? `
+        <div class="pd-reviews">
+          <h3>Customer reviews (${p.reviews ?? p.reviewsList.length})</h3>
+          ${p.reviewsList.map(r => `
+            <div class="pd-review">
+              <div class="who">
+                <b>${esc(r.name)}</b>
+                <span class="stars">${'★'.repeat(r.stars)}${'☆'.repeat(5 - r.stars)}</span>
+              </div>
+              <p>${esc(r.text)}</p>
+              <small>${new Date(r.date).toLocaleDateString('en-KE', {year:'numeric', month:'short', day:'numeric'})}</small>
+            </div>
+          `).join('')}
+        </div>
+      ` : ''}
+    </div>
+  `;
+  document.getElementById('productModal').classList.add('open');
+}
+function pdQtyChange(d) {
+  pdCurrentQty = Math.max(1, pdCurrentQty + d);
+  document.getElementById('pdQty').textContent = pdCurrentQty;
+  const p = products.find(x => x.id === pdCurrentId);
+  document.querySelector('.pd-add').textContent = `Add to cart — ${money(p.price * pdCurrentQty)}`;
+}
+
+// ============================================================
+// CART
+// ============================================================
+function addToCart(id, qty = 1) {
+  cart[id] = (cart[id] || 0) + qty;
+  save();
+  toast(`Added ${qty} × to cart`);
+}
+function changeQty(id, delta) {
+  cart[id] = (cart[id] || 0) + delta;
+  if (cart[id] <= 0) delete cart[id];
+  save();
+}
+function removeItem(id) { delete cart[id]; save(); }
+
+function renderCart() {
+  const entries = Object.entries(cart).map(([id, qty]) => ({p: products.find(p => p.id === +id), qty})).filter(x => x.p);
+  const count = entries.reduce((s, x) => s + x.qty, 0);
+  const subtotal = entries.reduce((s, x) => s + x.p.price * x.qty, 0);
+  const delivery = subtotal >= STORE.freeDeliveryThreshold ? 0 : (subtotal ? STORE.deliveryFee : 0);
+
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartTitleCount').textContent = count ? `(${count} items)` : '';
+
+  document.getElementById('cartItems').innerHTML = entries.length ? entries.map(({p, qty}) => `
+    <div class="cart-item">
+      <div class="cart-thumb"><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <strong>${esc(p.name)}</strong>
+        <small>${money(p.price)} / ${esc(p.unit)}</small>
+        <div class="qty">
+          <button onclick="changeQty(${p.id},-1)">−</button>
+          <span>${qty}</span>
+          <button onclick="changeQty(${p.id},1)">＋</button>
+        </div>
+      </div>
+      <button class="remove" onclick="removeItem(${p.id})" aria-label="Remove item">✕</button>
+    </div>
+  `).join('') : '<div class="empty"><div>🛒</div><strong>Your cart is empty</strong><p>Add some fresh products to get started.</p></div>';
+
+  const remaining = STORE.freeDeliveryThreshold - subtotal;
+  const progress = Math.min(100, (subtotal / STORE.freeDeliveryThreshold) * 100);
+  const freeBar = entries.length ? (subtotal >= STORE.freeDeliveryThreshold
+    ? `<div class="free-delivery success">🎉 You've unlocked FREE delivery!</div>`
+    : `<div class="free-delivery"><div class="free-delivery-bar"><div style="width:${progress}%"></div></div><small>Add ${money(remaining)} more for FREE delivery</small></div>`
+  ) : '';
+
+  document.getElementById('cartSummary').innerHTML = entries.length ? `
+    ${freeBar}
+    <div class="sumline"><span>Subtotal</span><b>${money(subtotal)}</b></div>
+    <div class="sumline"><span>Delivery</span><b class="${delivery === 0 ? 'free' : ''}">${delivery === 0 ? 'FREE' : money(delivery)}</b></div>
+    <div class="sumline total"><span>Total</span><span>${money(subtotal + delivery)}</span></div>
+    <button class="btn btn-primary checkout" onclick="openCheckout()">Proceed to Checkout →</button>
+    <div class="secure">🔒 Your details are kept private · Delivery in 24 hrs</div>
+  ` : '';
+
+  const isMobile = window.innerWidth <= 620;
+  document.getElementById('mobileCartBar').style.display = (isMobile && count > 0) ? 'flex' : 'none';
+  document.getElementById('mcCount').textContent = `${count} item${count !== 1 ? 's' : ''}`;
+  document.getElementById('mcTotal').textContent = money(subtotal + delivery);
+}
+
+// ============================================================
+// CHECKOUT (3 steps)
+// ============================================================
+function gotoStep(n) {
+  if (n === 2 && !document.getElementById('checkoutForm').reportValidity()) return;
+  if (n === 2) renderReview();
+  document.getElementById('step1').style.display = n === 1 ? 'block' : 'none';
+  document.getElementById('step2').style.display = n === 2 ? 'block' : 'none';
+  document.getElementById('step3').style.display = n === 3 ? 'block' : 'none';
+  document.querySelectorAll('.steps .step').forEach((s, i) => s.classList.toggle('active', i < n));
+}
+function renderReview() {
+  const entries = Object.entries(cart).map(([id, qty]) => ({p: products.find(p => p.id === +id), qty})).filter(x => x.p);
+  const subtotal = entries.reduce((s, x) => s + x.p.price * x.qty, 0);
+  const delivery = subtotal >= STORE.freeDeliveryThreshold ? 0 : STORE.deliveryFee;
+  document.getElementById('reviewBox').innerHTML = `
+    ${entries.map(({p, qty}) => `<div class="line"><span>${esc(p.name)} × ${qty}</span><b>${money(p.price * qty)}</b></div>`).join('')}
+    <div class="line"><span>Subtotal</span><b>${money(subtotal)}</b></div>
+    <div class="line"><span>Delivery</span><b>${delivery === 0 ? 'FREE' : money(delivery)}</b></div>
+    <div class="line total"><span>Total</span><span>${money(subtotal + delivery)}</span></div>
+  `;
+}
+function openCheckout() {
+  if (!Object.keys(cart).length) { toast('Your cart is empty'); return; }
+  gotoStep(1);
+  document.getElementById('checkoutModal').classList.add('open');
+}
+
+document.getElementById('checkoutForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target));
+  const entries = Object.entries(cart).map(([id, qty]) => ({p: products.find(x => x.id === +id), qty})).filter(x => x.p);
+  if (!entries.length) return toast('Your cart is empty');
+
+  const subtotal = entries.reduce((s, {p, qty}) => s + p.price * qty, 0);
+  const delivery = subtotal >= STORE.freeDeliveryThreshold ? 0 : STORE.deliveryFee;
+  const total = subtotal + delivery;
+  const orderId = 'FF-' + Date.now().toString().slice(-7);
+
+  const order = {
+    id: orderId, ...data,
+    items: entries.map(({p, qty}) => ({name: p.name, qty, price: p.price})),
+    subtotal, delivery, total,
+    status: 'Pending', date: new Date().toISOString()
+  };
+
+  const orders = JSON.parse(localStorage.getItem('farmfresh-orders') || '[]');
+  orders.unshift(order);
+  localStorage.setItem('farmfresh-orders', JSON.stringify(orders));
+  localStorage.setItem('farmfresh-last-order', JSON.stringify(order));
+
+  const lines = [
+    `*NEW FARMFRESH ORDER — ${orderId}*`, '',
+    `👤 Name: ${data.name}`,
+    `📞 Phone: ${data.phone}`,
+    `📍 Delivery: ${data.location}`,
+    '',
+    '*Items:*',
+    ...entries.map(({p, qty}) => `• ${p.name} × ${qty} — ${money(p.price * qty)}`),
+    '',
+    `Subtotal: ${money(subtotal)}`,
+    `Delivery: ${delivery === 0 ? 'FREE' : money(delivery)}`,
+    `*Total: ${money(total)}*`,
+    data.notes ? `\n📝 Notes: ${data.notes}` : ''
+  ].filter(Boolean).join('\n');
+
+  window.open(`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(lines)}`, '_blank');
+
+  cart = {};
+  save();
+  document.getElementById('checkoutModal').classList.remove('open');
+  document.getElementById('cartOverlay').classList.remove('open');
+  e.target.reset();
+  toast('Order sent! We will confirm on WhatsApp shortly.');
+  checkOrderAgain();
+});
+
+// ============================================================
+// ORDER AGAIN
+// ============================================================
+function checkOrderAgain() {
+  const last = JSON.parse(localStorage.getItem('farmfresh-last-order') || 'null');
+  if (!last || !last.items?.length) return;
+  const availItems = last.items.filter(i => products.find(p => p.name === i.name));
+  if (!availItems.length) return;
+  document.getElementById('orderAgain').classList.add('show');
+  document.getElementById('orderAgainText').textContent = `Repeat your last order (${availItems.length} items, ${money(last.total)})?`;
+}
+function repeatOrder() {
+  const last = JSON.parse(localStorage.getItem('farmfresh-last-order') || 'null');
+  if (!last) return;
+  last.items.forEach(i => {
+    const p = products.find(x => x.name === i.name);
+    if (p) cart[p.id] = (cart[p.id] || 0) + i.qty;
+  });
+  save();
+  toast('Last order added to cart');
+  document.getElementById('cartOpen').click();
+}
+
+// ============================================================
+// EVENT LISTENERS
+// ============================================================
+document.querySelectorAll('#filterList button').forEach(b => b.addEventListener('click', () => chooseCategory(b.dataset.cat)));
+
+let searchTimer;
+document.getElementById('search').addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(renderProducts, 200);
+});
+
+const maxPriceInput = document.getElementById('maxPrice');
+maxPriceInput.max = Math.ceil(maxPrice / 100) * 100;
+maxPriceInput.value = maxPriceInput.max;
+document.getElementById('priceLabel').textContent = money(maxPrice);
+maxPriceInput.addEventListener('input', e => {
+  maxPrice = +e.target.value;
+  document.getElementById('priceLabel').textContent = money(maxPrice);
+  renderProducts();
+});
+
+document.getElementById('sort').addEventListener('change', e => {
+  sortMode = e.target.value;
+  document.getElementById('sortMobile').value = sortMode;
+  renderProducts();
+});
+document.getElementById('sortMobile').addEventListener('change', e => {
+  sortMode = e.target.value;
+  document.getElementById('sort').value = sortMode;
+  renderProducts();
+});
+
+document.getElementById('resetFilters').onclick = () => {
+  maxPrice = Math.ceil(Math.max(...products.map(p => p.price)) / 100) * 100;
+  sortMode = 'featured';
+  activeCat = 'All';
+  document.getElementById('maxPrice').value = maxPrice;
+  document.getElementById('priceLabel').textContent = money(maxPrice);
+  document.getElementById('sort').value = 'featured';
+  document.getElementById('sortMobile').value = 'featured';
+  document.getElementById('search').value = '';
+  chooseCategory('All');
+};
+
+document.getElementById('cartOpen').onclick = () => document.getElementById('cartOverlay').classList.add('open');
+document.getElementById('cartClose').onclick = () => document.getElementById('cartOverlay').classList.remove('open');
+document.getElementById('cartOverlay').addEventListener('click', e => { if (e.target.id === 'cartOverlay') e.currentTarget.classList.remove('open'); });
+
+document.getElementById('newsletter').addEventListener('submit', e => {
+  e.preventDefault();
+  e.target.reset();
+  toast('Thanks for subscribing!');
+});
+
+window.addEventListener('focus', () => {
+  const fresh = JSON.parse(localStorage.getItem('farmfresh-products') || 'null');
+  if (fresh) {
+    products = fresh;
+    renderProducts();
+    renderCart();
+  }
+});
+
+// Close modals with Escape
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal.open, .overlay.open').forEach(m => m.classList.remove('open'));
+  }
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ============================================================
+// INIT
+// ============================================================
+renderHero();
+renderMobileChips();
+renderProducts();
+renderCart();
+checkOrderAgain();
+</script>
+</body>
+</html>
